@@ -43,9 +43,7 @@
 7. [http://127.0.0.1:3000/app_dev.php/](http://127.0.0.1:3000/app_dev.php/) should show the initial screen with debug turned on
   - Note that the port here should be the value of `PORT` in the `.env` file (default being 3000)
   
-8. If you have run these manual tasks, you will also need to create the administrative account and password for the system:
-    ```
-    ./bin/console salt:user:add admin Unknown --password=secret --role=super-user
+8. If you have run these manual tasks, you will also need to create the administrative account and password for the system:`./bin/console salt:user:add admin Unknown --password=secret --role=super-user`
 9. To create an organization use `./bin/console salt:org:add [organization name]`
 10. To create a user use `./bin/console salt:user:add [username] [--password="secret"] [--role="rolename"]`
 
