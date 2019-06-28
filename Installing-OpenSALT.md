@@ -13,6 +13,7 @@
   ```
 
 3. Edit docker/.env and set desired values
+  - See [the configuration page](Configuring--OpenSALT) for more instruction.
   - The `PORT` specified is what is used in step 7 below
 
 4. Start the application
