@@ -1,3 +1,8 @@
-Welcome to the OpenSALT wiki!
+# Standards Alignment Tool User's Guide
+This wiki establishes the knowledge base for the OpenSALT project.
 
-General information is at https://www.opensalt.org
+## Key pages
+* [Severity-Level - Label-Definitions.md](https://github.com/opensalt/opensalt/wiki/Reference/Severity-Level---Label-Definitions.md)
+* [Troubleshooting Tips](https://github.com/opensalt/opensalt/wiki/Troubleshooting/Troubleshooting.md)
+
+
