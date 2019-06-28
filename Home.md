@@ -12,6 +12,7 @@ While this wiki will guide you through the process of setting up, configuring an
 * Symfony
 
 ## Getting Started
+
 *[Installing OpenSALT](Installing-OpenSALT)
 *[Configuring OpenSALT](Configuring-OpenSALT)
 *[Administering OpenSALT](Administering-OpenSALT)
