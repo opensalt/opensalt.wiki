@@ -48,4 +48,5 @@
     ./bin/console salt:user:add admin Unknown --password=secret --role=super-user
 9. To create an organization use `./bin/console salt:org:add [organization name]`
 10. To create a user use `./bin/console salt:user:add [username] [--password="secret"] [--role="rolename"]`
-  > > The *initial_dev_install.sh* command creates an initial super admin "admin" with password "secret"
+
+_The *initial_dev_install.sh* command creates an initial super admin "admin" with password "secret"_
