@@ -1,1 +1,1 @@
-Commands, functions, soforth.
+A complete user-facing guide with integrated tutorial videos is at http://docs.opensalt.org and has different versions to match various older OpenSALT Releases.
