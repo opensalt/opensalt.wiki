@@ -1,0 +1,1 @@
+Describes how to install OpenSALT for the first time.
