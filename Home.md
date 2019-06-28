@@ -3,7 +3,7 @@ OpenSALT is an MIT-licensed competency management tool based on the [IMS Global 
 
 This document serves as the central repository for the installation, configuration and administration of the OpenSALT system.
 
-OpenSALT is a PHP7.2 application that runs inside of three Docker instances: an Nginx server, a PHP server and a MySQL database server. Docker provides the global environment variables that define the specific implementation of OpenSALT, loading those values from a .env file located at the root of the project. 
+OpenSALT is a PHP7.2 application that runs inside of three Docker containers: an Nginx container, a PHP container and a MySQL database container. Docker provides the global environment variables that define the specific implementation of OpenSALT, loading those values from a .env file located at the root of the project. 
 
 ## Prerequisites
 While this wiki will guide you through the process of setting up, configuring and administering OpenSALT, users should be well-versed in the following technologies before proceeding:
