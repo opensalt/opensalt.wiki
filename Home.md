@@ -13,7 +13,7 @@ While this wiki will guide you through the process of setting up, configuring an
 
 ## Getting Started
 
-*[Installing OpenSALT](Installing-OpenSALT)
-*[Configuring OpenSALT](Configuring-OpenSALT)
-*[Administering OpenSALT](Administering-OpenSALT)
-*[Using OpenSALT](Using-OpenSALT)
+* [Installing OpenSALT](Installing-OpenSALT)
+* [Configuring OpenSALT](Configuring-OpenSALT)
+* [Administering OpenSALT](Administering-OpenSALT)
+* [Using OpenSALT](Using-OpenSALT)
