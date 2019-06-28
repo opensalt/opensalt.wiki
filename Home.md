@@ -1,8 +1,12 @@
-# Open Standards Alignment Tool User's Guide
-This is a prototype for testing the [IMS Global Learning Consortium® CASE™ Specification](https://www.imsglobal.org/case) and proving its use in real-world scenarios based on various proof of concept and pilot projects.
-
-The code is intended to run using a set of docker containers using docker-compose so that it can be easily deployed in any Linux environment with docker installed.
+# About OpenSALT
+OpenSALT is an MIT-licensed competency management tool based on the [IMS Global Learning Consortium® CASE™ Specification](https://www.imsglobal.org/case). The goal is to have a complete set of open, certified frameworks available in the best human and machine readable formats. With the CASE specification in place, OpenSALT will be the platform of choice for education agencies to manage and publish their standards and teachers to both learn about their standards and make connections to other related frameworks. 
 
 This document serves as the central repository for the installation, configuration and administration of the OpenSALT system.
 
+OpenSALT is a PHP7.2 application that runs inside of three Docker instances: an Nginx server, a PHP server and a MySQL database server. Docker provides the global environment variables that define the specific implementation of OpenSALT, loading those values from a .env file located at the root of the project. 
 
+## Prerequisites
+While this wiki will guide you through the process of setting up, configuring and administering OpenSALT, users should be well-versed in the following technologies before proceeding:
+* Docker
+* Docker Compose
+* Symfony
