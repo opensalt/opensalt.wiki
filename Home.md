@@ -3,11 +3,6 @@ This is a prototype for testing the [IMS Global Learning Consortium® CASE™ Sp
 
 The code is intended to run using a set of docker containers using docker-compose so that it can be easily deployed in any Linux environment with docker installed.
 
-This document serves as the central repository for the installation, configuration and administration of the OpenSALT system. 
-
-## Key Pages:
-1. This
-2. That
-3. The other
+This document serves as the central repository for the installation, configuration and administration of the OpenSALT system.
 
 
