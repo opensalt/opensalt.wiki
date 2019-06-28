@@ -5,7 +5,7 @@ The code is intended to run using a set of docker containers using docker-compos
 
 This document serves as the central repository for the installation, configuration and administration of the OpenSALT system. 
 ## Key pages
-* [Severity-Level - Label-Definitions.md](Reference/Severity-Level---Label-Definitions)
-* [Troubleshooting Tips](Troubleshooting/Troubleshooting)
+*[Severity-Level - Label-Definitions.md](Reference/Severity-Level---Label-Definitions)
+*[Troubleshooting Tips](Troubleshooting/Troubleshooting)
 
 
