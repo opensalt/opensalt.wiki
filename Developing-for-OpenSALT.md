@@ -1,7 +1,7 @@
 # The Development Process
 The basic organization of and development lifecycle of a project which uses Docker global settings to configure a Symfony application may look unfamiliar to many seasoned PHP developers. Because global variables need to be updated in the local .env file for your development environment, then passed into Docker to make them available for injection into Symfony objects, this cycle begins to look a bit more like a "compiled" language in terms of the process. For this reason, this document was created to ease the transition for developers curious about the OpenSALT process and the IMS Global Learning Consortium® CASE™ Specification.
 
-## Important Notes
+## Key Configuration Files
 1. Developers should familiarize themselves with the configuration file `/docker/docker-compose.yml`. This file defines the global variables that live within the Docker containers, and in the context of OpenSALT, further defines configuration options for the custom functioning of any instance of OpenSALT. Any variable defined in this file can have it's value assigned in the `.env` file.
 2. Developers should also review the `config/services.yaml` file. This file contains the logic required for automatic variable injection within the Symfony suite. Values defined in the `docker-compose.yml` file can be used here to inject them automatically into the service classes your application requires.
 3. Finally, the `.env` file that lives in the root of your project is used to define global variables within Docker and by extension, modifies the configuration of the application. Note that any key/value pair added here _must_ have a companion global variable in `docker-compose.yml`. 
