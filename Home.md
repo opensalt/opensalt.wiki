@@ -15,5 +15,6 @@ While this wiki will guide you through the process of setting up, configuring an
 
 * [Installing OpenSALT](Installing-OpenSALT)
 * [Configuring OpenSALT](Configuring-OpenSALT)
+* [Developing for OpenSALT](Developing-for-OpenSALT)
 * [Administering OpenSALT](Administering-OpenSALT)
 * [Using OpenSALT](Using-OpenSALT)
