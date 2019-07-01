@@ -17,3 +17,6 @@ Owing in large part to the above configuration files, development for OpenSALT r
    * Compiles Javascript libraries using [Symfony Encore](https://symfony.com/doc/current/frontend.html)
    * Runs migration operations on the database.
 4. `rm -rf ./var/cache/prod/*;rm -rf ./var/cache/dev/*;` You may find that, depending on your setup, you may need to remove the cache files manually.
+5. `make cc` Clears caches.
+6. `make composer-install` Install Composer libraries.
+7. `make yarn-install` Install Node dependencies
