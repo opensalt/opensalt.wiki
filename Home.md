@@ -21,3 +21,4 @@ Docker and Docker Compose will need to be installed before proceeding.
 * [Developing for OpenSALT](Developing-for-OpenSALT)
 * [Administering OpenSALT](Administering-OpenSALT)
 * [Using OpenSALT](Using-OpenSALT)
+* [Reference: Severity Levels and Definitions](Reference/Severity-Level---Label-Definitions)
