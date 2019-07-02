@@ -8,7 +8,8 @@ and Docker Compose from [here](https://docs.docker.com/compose/install/)
 ## Automatic Installation:
 OpenSALT comes pre-loaded with batch scripts that can largely automate the process of setting up OpenSALT on your server. Run the following command to attempt automatic installation:
 `./local-dev/initial_dev_install.sh`
-_The *initial_dev_install.sh* command creates an initial super admin "admin" with password "secret"_
+
+_The *initial_dev_install.sh* command creates an initial super admin "**admin**" with password "**secret**"_
 
 ## Manual Installation:
 
