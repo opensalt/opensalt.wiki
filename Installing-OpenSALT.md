@@ -1,4 +1,4 @@
-# Install Docker and Docker Compose, First
+## Install Docker and Docker Compose, First
 Install Docker from [here](https://www.docker.com/products/docker)
    and Docker Compose from [here](https://docs.docker.com/compose/install/)
 
