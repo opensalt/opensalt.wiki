@@ -3,7 +3,7 @@ Install Docker from [here](https://www.docker.com/products/docker)
 and Docker Compose from [here](https://docs.docker.com/compose/install/)
 
 ## Clone OpenSALT into your dev environment:
-`git clone https://github.com/opensalt/opensalt.git`; 
+`git clone https://github.com/opensalt/opensalt.git` 
 
 ## Automatic Installation:
 OpenSALT comes pre-loaded with batch scripts that can largely automate the process of setting up OpenSALT on your server. Run the following command to attempt automatic installation:
