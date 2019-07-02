@@ -1,10 +1,17 @@
-1. Install Docker from [here](https://www.docker.com/products/docker)
+# Install Docker and Docker Compose, First
+Install Docker from [here](https://www.docker.com/products/docker)
    and Docker Compose from [here](https://docs.docker.com/compose/install/)
 
-  > **Note: the rest of the following can be automated by running `./local-dev/initial_dev_install.sh`**
-  > `./bin/build.sh` also does much of the following, for doing a "build" after one has started development
+## Clone the OpenSALT project into your project:
+`git clone https://github.com/opensalt/opensalt.git`; 
 
-2. Create env file and docker-compose file
+## Automatic Installation:
+OpenSALT comes pre-loaded with batch scripts that can largely automate the process of setting up OpenSALT on your server. Run the following command to attempt automatic instalation:
+`./local-dev/initial_dev_install.sh`
+
+## Manual Installation:
+
+1. Create env file and docker-compose file
   ```
   cp docker/.env.dist docker/.env
   ln -s docker/.env .env
@@ -12,11 +19,11 @@
   ln -s docker-compose.dev.yml docker/docker-compose.yml
   ```
 
-3. Edit docker/.env and set desired values
+2. Edit docker/.env and set desired values
   - See [the configuration page](Configuring-OpenSALT) for more instruction.
   - The `PORT` specified is what is used in step 7 below
 
-4. Start the application
+3. Start the application
   ```
   make up
   ```
@@ -26,7 +33,7 @@
     make down
     ```
 
-5. Install libraries with composer/yarn and build application
+4. Install libraries with composer/yarn and build application
   ```
   make force-build
   ```
@@ -35,16 +42,16 @@
   * Linux users should set the cache directory permssions: `chmod 777 var/cache`
   
 
-6. Run database migrations
+5. Run database migrations
   ```
   make migrate
   ```
 
-7. [http://127.0.0.1:3000/app_dev.php/](http://127.0.0.1:3000/app_dev.php/) should show the initial screen with debug turned on
+6. [http://127.0.0.1:3000/app_dev.php/](http://127.0.0.1:3000/app_dev.php/) should show the initial screen with debug turned on
   - Note that the port here should be the value of `PORT` in the `.env` file (default being 3000)
   
-8. If you have run these manual tasks, you will also need to create the administrative account and password for the system:`./bin/console salt:user:add admin Unknown --password=secret --role=super-user`
-9. To create an organization use `./bin/console salt:org:add [organization name]`
-10. To create a user use `./bin/console salt:user:add [username] [--password="secret"] [--role="rolename"]`
+7. If you have run these manual tasks, you will also need to create the administrative account and password for the system:`./bin/console salt:user:add admin Unknown --password=secret --role=super-user`
+8. To create an organization use `./bin/console salt:org:add [organization name]`
+9. To create a user use `./bin/console salt:user:add [username] [--password="secret"] [--role="rolename"]`
 
 _The *initial_dev_install.sh* command creates an initial super admin "admin" with password "secret"_
