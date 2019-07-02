@@ -26,8 +26,9 @@ _The **initial_dev_install.sh** command creates an initial super admin "**admin*
   - See [the configuration page](Configuring-OpenSALT) for more instruction.
   - The `PORT` specified is what is used in step 7 below
 
-3. At this point, we can temporarily start and stop the Docker containers for our application to check for errors. To start up our Docker containers, we use a `Makefile` function: `make up`
+3. At this point, we can temporarily start and stop the Docker containers for our application to check for errors. 
 
+   * To start up our Docker containers, we use a `Makefile` function: `make up`
    * To stop the application, we use `make down`
 
 4. Next, install the libraries configured by Composer and Yarm with this function:
