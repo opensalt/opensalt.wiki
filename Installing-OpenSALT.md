@@ -1,6 +1,7 @@
 ## Install Docker and Docker Compose, First
-Install Docker from [here](https://www.docker.com/products/docker)
-and Docker Compose from [here](https://docs.docker.com/compose/install/)
+
+* Install Docker from [here](https://www.docker.com/products/docker)
+* Install Docker Compose from [here](https://docs.docker.com/compose/install/)
 
 ## Clone OpenSALT into your dev environment:
 `git clone https://github.com/opensalt/opensalt.git` 
