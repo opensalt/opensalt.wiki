@@ -50,7 +50,7 @@ _The **initial_dev_install.sh** command creates an initial super admin "**admin*
   make migrate
   ```
 
-6. [http://127.0.0.1:3000/app_dev.php/](http://127.0.0.1:3000/app_dev.php/) should show the initial screen with debug turned on
+6. Browse to [http://127.0.0.1:3000/app_dev.php/](http://127.0.0.1:3000/app_dev.php/) and you shoud see the initial OpenSALT view, with debug turned on
   - Note that the port here should be the value of `PORT` in the `.env` file (default being 3000)
   
 7. If you have run these manual tasks, you will also need to create the administrative account and password for the system:`./bin/console salt:user:add admin Unknown --password=secret --role=super-user`
