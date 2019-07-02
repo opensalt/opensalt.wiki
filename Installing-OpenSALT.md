@@ -2,7 +2,7 @@
 Install Docker from [here](https://www.docker.com/products/docker)
 and Docker Compose from [here](https://docs.docker.com/compose/install/)
 
-## Clone the OpenSALT project into your project:
+## Clone the OpenSALT project into your development environment:
 `git clone https://github.com/opensalt/opensalt.git`; 
 
 ## Automatic Installation:
