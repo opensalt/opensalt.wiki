@@ -1,10 +1,7 @@
-OpenSALT Configuration
-======================
+OpenSALT is configured using a docker-compose.yaml file to load global variables into the various containers. To keep this file clean and secure, it is recommended that the values be set in a custom `.env` file which we create when installing the application. Listed below are the default configuration settings and their uses:
 
-OpenSALT is intended to be configured using environment variables that can be passed into the docker container via the `docker/.env` file.
+## MySQL configuration
 
-MySQL configuration
--------------------
 To set the location of the MySQL database use the environment variables
 
  - MYSQL_HOST - Hostname to connect to the database
@@ -13,16 +10,14 @@ To set the location of the MySQL database use the environment variables
  - MYSQL_USER - Username used to connect to the database
  - MYSQL_PASSWORD - Password used to connect to the database
 
-Secrets configuration
----------------------
+## Secrets configuration
 
 A couple secrets are required for creating secure tokens
 
  - APP_SECRET - Should be a long random string
  - COOKIE_SECRET - Should be a different long random string
 
-Branding configuration
-----------------------
+## Branding configuration
 
 OpenSALT can have some branding associated with it
 
@@ -31,8 +26,7 @@ OpenSALT can have some branding associated with it
  - BRAND_LOGO_STYLE - *(optional)* An embedded style that will be added to the **img** tag of the logo
  - BRAND_LINK_STYLE - *(optional)* An embedded style that will be added ot the **a** tag wrapping the logo
 
-Optional Features
------------------------
+## Optional Features
 
 ### Commenting
 
