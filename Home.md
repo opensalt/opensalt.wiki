@@ -8,9 +8,11 @@ OpenSALT is a PHP7.2 application that runs inside of three Docker containers: an
 ## Prerequisites
 While this wiki will guide you through the process of setting up, configuring and administering OpenSALT, users should be well-versed in the following technologies before proceeding:
 
-* Docker
-* Docker Compose
-* Symfony
+* [Docker](https://www.docker.com/)
+* [Docker Compose](https://docs.docker.com/compose/)
+* [Symfony](https://symfony.com/)
+
+Docker and Docker Compose will need to be installed before proceeding.
 
 ## Getting Started
 
