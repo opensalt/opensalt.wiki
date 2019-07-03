@@ -49,9 +49,9 @@ OpenSALT uses the [jQuery Comments](http://viima.github.io/jquery-comments/) bun
 
 ### Realtime notifications
 
-OpenSALT can use Google's Firebase realtime database to update editors in real-time.
+OpenSALT can use Google's [Firebase](https://firebase.google.com/) realtime database to update editors in real-time.
 
-Read the [docs/deployments/firebase.md](./deployments/firebase.md) file to see how to configure it.
+Read the [Firebase documentation](Reference/Firebase) file to see how to configure it.
 
 ### Additional Fields
 
