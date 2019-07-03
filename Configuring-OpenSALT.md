@@ -63,6 +63,7 @@ Read the [Firebase documentation](Reference/Firebase) file to see how to configu
 
 ### CASE Network Authentication
 If your application requires framework definitions from the CASE Network's authenticated service, complete the following settings:
+
 - CASE_NETWORK_CLIENT_ID - Provided by CASE
 - CASE_NETWORK_CLIENT_SECRET - Provided by CASE
 - CASE_NETWORK_TOKEN_ENDPOINT - The authentication server. 
