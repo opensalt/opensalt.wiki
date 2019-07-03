@@ -35,15 +35,17 @@ _For detailed explanation of these settings, see [this article](https://symfony.
 
 - MAILER_TRANSPORT - The transport method for messages. Valid options include `smtp`, `gmail`, `mail`, `sendmail` or `null`
 - MAILER_HOST - SMTP Host
-- MAILER_AUTH_MODE - Valid values are plain, login, cram-md5, or null
+- MAILER_AUTH_MODE - Valid values are `plain`, `login`, `cram-md5`, or `null`
 - MAILER_USER - If authentication is required
 - MAILER_PASSWORD - If authentication is required
 - MAILER_PORT - Default: 25 or 465 (depending on encryption)
 
 ### Commenting
 
-OpenSALT uses the http://viima.github.io/jquery-comments/ bundle to allow editors to comment on and upvote published frameworks
-  - COMMENTS_FEATURE - *(optional)* set to **always-active** to enable, the default is **inactive**
+OpenSALT uses the [jQuery Comments](http://viima.github.io/jquery-comments/) bundle to allow editors to comment on and upvote published frameworks.
+
+  - COMMENTS_FEATURE - Set to `always-active` to enable, the default is `inactive`
+  - COMMENT_ATTACHMENTS - Allow for the addition of small attachments to comments. Set to `always-active` to enable, the default is `inactive`.
 
 ### Realtime notifications
 
