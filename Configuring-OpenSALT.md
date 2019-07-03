@@ -61,6 +61,15 @@ Read the [Firebase documentation](Reference/Firebase) file to see how to configu
   - FIREBASE_CLIENT_EMAIL 
   - FIREBASE_PRIVATE_KEY
 
+### CASE Network Authentication
+If your application requires framework definitions from the CASE Network's authenticated service, complete the following settings:
+- CASE_NETWORK_CLIENT_ID - Provided by CASE
+- CASE_NETWORK_CLIENT_SECRET - Provided by CASE
+- CASE_NETWORK_TOKEN_ENDPOINT - The authentication server. 
+   * Defaults to `https://oauth2-case.imsglobal.org/oauth2server/clienttoken`
+- CASE_NETWORK_SCOPE - The authorization scope provided by CASE. 
+   * Defaults to `http://purl.imsglobal.org/casenetwork/case/v1p0/scope/all.readonly`
+
 ### Additional Fields
 
 For the purpose of increasing presentation appeal, OpenSALT allows for additional fields in release 2.2. To add additional fields to CfItem, navigate to /additionalfield as a logged in SuperUser and add a field with LsItem in the dropdown.
