@@ -71,6 +71,12 @@ If your application requires framework definitions from the CASE Network's authe
 - CASE_NETWORK_SCOPE - The authorization scope provided by CASE. 
    * Defaults to `http://purl.imsglobal.org/casenetwork/case/v1p0/scope/all.readonly`
 
+### ReCaptcha
+OpenSALT authentication can be secured with the use of [Google's ReCaptcha](https://www.google.com/recaptcha/intro/v3.html). To use your ReCaptcha API credentials, configure the following settings with the values provided by Google:
+
+- GOOGLE_CAPTCHA_SITE_KEY
+- GOOGLE_CAPTCHA_SECRET_KEY
+
 ### Additional Fields
 
 For the purpose of increasing presentation appeal, OpenSALT allows for additional fields in release 2.2. To add additional fields to CfItem, navigate to /additionalfield as a logged in SuperUser and add a field with LsItem in the dropdown.
