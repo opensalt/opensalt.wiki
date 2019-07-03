@@ -11,6 +11,7 @@ While this wiki will guide you through the process of setting up, configuring an
 * [Docker](https://www.docker.com/)
 * [Docker Compose](https://docs.docker.com/compose/)
 * [Symfony](https://symfony.com/)
+* Makefile
 
 Docker and Docker Compose will need to be installed before proceeding.
 
