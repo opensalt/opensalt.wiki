@@ -52,6 +52,13 @@ OpenSALT uses the [jQuery Comments](http://viima.github.io/jquery-comments/) bun
 OpenSALT can use Google's [Firebase](https://firebase.google.com/) realtime database to update editors in real-time.
 
 Read the [Firebase documentation](Reference/Firebase) file to see how to configure it.
+  - FIREBASE_API_KEY to be the **apiKey** from the copied config
+  - FIREBASE_AUTH_DOMAIN to be the **authDomain** from the copied 
+  - FIREBASE_DB_URL - to be the **databaseURL** from the copied 
+  - FIREBASE_PROJECT_ID - to be the **project_id** from the key file
+  - FIREBASE_CLIENT_ID - to be the **client_id** from the key 
+  - FIREBASE_CLIENT_EMAIL - to be the **client_email** from the key 
+  - FIREBASE_PRIVATE_KEY - to be the **private_key** from the key file
 
 ### Additional Fields
 
