@@ -33,12 +33,12 @@ OpenSALT can have some branding associated with it
 ### Email Notifications
 _For detailed explanation of these settings, see [this article](https://symfony.com/doc/current/reference/configuration/swiftmailer.html#port)_
 
-MAILER_TRANSPORT - The transport method for messages. Valid options include `smtp`, `gmail`, `mail`, `sendmail` or `null`
-MAILER_HOST - SMTP Host
-MAILER_AUTH_MODE - Valid values are plain, login, cram-md5, or null
-MAILER_USER - If authentication is required
-MAILER_PASSWORD - If authentication is required
-MAILER_PORT - Default: 25 or 465 (depending on encryption)
+- MAILER_TRANSPORT - The transport method for messages. Valid options include `smtp`, `gmail`, `mail`, `sendmail` or `null`
+- MAILER_HOST - SMTP Host
+- MAILER_AUTH_MODE - Valid values are plain, login, cram-md5, or null
+- MAILER_USER - If authentication is required
+- MAILER_PASSWORD - If authentication is required
+- MAILER_PORT - Default: 25 or 465 (depending on encryption)
 
 ### Commenting
 
