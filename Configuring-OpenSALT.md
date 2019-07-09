@@ -2,6 +2,13 @@ OpenSALT is configured using a docker-compose.yaml file to load global variables
 
 ## Default Configuration Values
 
+### Session and Server Configuration
+
+* SESSION_MAX_IDLE_TIME - Sets the maximum age of session cookies.
+* ATTACHMENT_URL_PREFIX - Sets the directory into which attachments will be saved.
+* LOCAL_FILESYSTEM_PATH - The local server file path.
+* LOCAL_URI_HOST - Sets the host portion of the local development URI
+
 ### MySQL configuration
 
 To set the location of the MySQL database use the environment variables
