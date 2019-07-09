@@ -96,6 +96,13 @@ If you prefer your application to store it's files in AWS cloud storage rather t
 * AWS_S3_REGION - Select the region closest to your application.
 * AWS_S3_BUCKET - The name of the AWS bucket to use
 
+### USER SETTINGS
+
+* USE_MAIL_FEATURE
+* MAIL_FEATURE_FROM_EMAIL
+* CREATE_ACCOUNT_FEATURE
+* VISUALIZATION_FEATURE
+
 ### Additional Fields
 
 For the purpose of increasing presentation appeal, OpenSALT allows for additional fields in release 2.2. To add additional fields to CfItem, navigate to /additionalfield as a logged in SuperUser and add a field with LsItem in the dropdown.
