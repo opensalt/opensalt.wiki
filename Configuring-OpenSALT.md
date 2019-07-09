@@ -47,6 +47,8 @@ OpenSALT uses the [jQuery Comments](http://viima.github.io/jquery-comments/) bun
   - COMMENTS_FEATURE - Set to `always-active` to enable, the default is `inactive`
   - COMMENT_ATTACHMENTS - Allow for the addition of small attachments to comments. Set to `always-active` to enable, the default is `inactive`.
 
+**Note: in order for this configuration to work, the LOCAL_FILESYSTEM_PATH constant must be set to a directory which is reachable by the server.
+
 ### Realtime notifications
 
 OpenSALT can use Google's [Firebase](https://firebase.google.com/) realtime database to update editors in real-time.
