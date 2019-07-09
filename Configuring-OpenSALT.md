@@ -96,7 +96,7 @@ If you prefer your application to store it's files in AWS cloud storage rather t
 * AWS_S3_REGION - Select the region closest to your application.
 * AWS_S3_BUCKET - The name of the AWS bucket to use
 
-### USER SETTINGS
+### User Settings
 
 * USE_MAIL_FEATURE
 * MAIL_FEATURE_FROM_EMAIL
