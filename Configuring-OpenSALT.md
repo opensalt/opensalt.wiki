@@ -85,6 +85,17 @@ OpenSALT authentication can be secured with the use of [Google's ReCaptcha](http
 - GOOGLE_CAPTCHA_SITE_KEY
 - GOOGLE_CAPTCHA_SECRET_KEY
 
+### Amazon Web Services
+
+If you prefer your application to store it's files in AWS cloud storage rather than local, configure the following settings:
+
+* BUCKET_PROVIDER - Set to `S3` for AWS access.
+* AWS_ACCESS_KEY_ID - From your AWS Dashboard
+* AWS_SECRET_ACCESS_KEY - From your AWS Dashboard
+* AWS_S3_PREFIX - A prefixing directory into which you want to store files inside the AWS bucket.
+* AWS_S3_REGION - Select the region closest to your application.
+* AWS_S3_BUCKET - The name of the AWS bucket to use
+
 ### Additional Fields
 
 For the purpose of increasing presentation appeal, OpenSALT allows for additional fields in release 2.2. To add additional fields to CfItem, navigate to /additionalfield as a logged in SuperUser and add a field with LsItem in the dropdown.
