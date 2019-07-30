@@ -55,6 +55,21 @@ OpenSALT uses the [jQuery Comments](http://viima.github.io/jquery-comments/) bun
 
 **Note: in order for this configuration to work, the [LOCAL_FILESYSTEM_PATH](Configuring-OpenSALT#default-configuration-values_session-and-server-configuration) constant must be set to a directory which is reachable by the server.
 
+### Mail Service/Self-Service Add a User
+
+OpenSALT can allow users to self-create an organization and acccount, then email them when that account has been authorized by a super-user of the site on the User management page /admin/user/ where an option to Approve will appear. By default accounts created in this way are suspended upon creation, and cannot Comment until approved.
+
+ - CREATE_ACCOUNT_FEATURE - always-active or leave empty (turns on "create account" text on public /cfdoc
+ - USE_MAIL_FEATURE - always-active or leave empty
+ - MAILER_HOST - for example, smtp.sendgrid.com
+ - MAILER_USER - the account for your mail service
+ - MAILER_PASSWORD - the password for your user. This is stored just on the server configuration level so should be safe
+ - MAIL_FEATURE_FROM_EMAIL - the account that your users will see the email is from
+ - MAILER_AUTH_MODE - usually 'login'
+ - MAILER_PORT - make sure there are no conflicts 
+ - MAILER_TRANSPORT: (often SMTP)
+OpenSALT instance with this feature active: http://frameworks.act.org
+
 ### Realtime notifications
 
 OpenSALT can use Google's [Firebase](https://firebase.google.com/) realtime database to update editors in real-time.
@@ -95,13 +110,6 @@ If you prefer your application to store it's files in AWS cloud storage rather t
 * AWS_S3_PREFIX - A prefixing directory into which you want to store files inside the AWS bucket.
 * AWS_S3_REGION - Select the region closest to your application.
 * AWS_S3_BUCKET - The name of the AWS bucket to use
-
-### User Settings
-
-* USE_MAIL_FEATURE
-* MAIL_FEATURE_FROM_EMAIL
-* CREATE_ACCOUNT_FEATURE
-* VISUALIZATION_FEATURE
 
 ### Additional Fields
 
