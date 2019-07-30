@@ -26,4 +26,4 @@ Docker and Docker Compose will need to be installed before proceeding.
 
 ## Advanced Topics
 
-* Using OpenSALT in "Chooser Mode."
+* [Using OpenSALT in "Chooser Mode."](Running-OpenSALT-in-Chooser-Mode)
