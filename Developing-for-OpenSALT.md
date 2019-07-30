@@ -1,6 +1,14 @@
 # The Development Process
 The basic organization of and development lifecycle of a project which uses Docker global settings to configure a Symfony application may look unfamiliar to many seasoned PHP developers. Because global variables need to be updated in the local .env file for your development environment, then passed into Docker to make them available for injection into Symfony objects, this cycle begins to look a bit more like a "compiled" language in terms of the process. For this reason, this document was created to ease the transition for developers curious about the OpenSALT process and the IMS Global Learning Consortium® CASE™ Specification.
 
+## Using the `app_dev.php` front controller
+
+In order to use `/app_dev.php/...` you will need to ensure that the appropriate environment variable(s) are set when starting the docker containers in the `docker/.env` file.
+
+* **ALLOW_LOCAL_DEV** - set to allow using the development front controller from a non-routable IP address.
+* **ALLOW_EXTERNAL_DEV_IPS** - set to a comma separated list of IP addresses to allow those addresses to have access to the development front controller.
+* **DEV_COOKIE** - set to a secret value, then as a super user you can go to `/dev/cookie` on the site and a cookie will be set on the browser.  As long as the cookie is passed with the correct value the browser will be able to access the development front controller.
+
 ## Key Configuration Files
 1. Developers should familiarize themselves with the configuration file `/docker/docker-compose.yml`. Among its other uses, this file defines the global variables that live within the Docker containers, and in the context of OpenSALT, further defines configuration options for the custom functioning of any instance of OpenSALT. Any variable defined in this file can have it's value assigned in the `.env` file.
 2. Developers should also review the `config/services.yaml` file. This file contains the logic required for automatic variable injection within the Symfony suite. Values defined in the `docker-compose.yml` file can be used here to inject them automatically into the service classes your application requires.
