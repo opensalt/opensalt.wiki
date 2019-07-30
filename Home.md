@@ -23,3 +23,7 @@ Docker and Docker Compose will need to be installed before proceeding.
 * [Administering OpenSALT](Administering-OpenSALT)
 * [Using OpenSALT](Using-OpenSALT)
 * [Reference: Severity Levels and Definitions](Reference/Severity-Level---Label-Definitions)
+
+## Advanced Topics
+
+* Using OpenSALT in "Chooser Mode."
