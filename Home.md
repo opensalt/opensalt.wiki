@@ -25,8 +25,8 @@ Docker and Docker Compose will need to be installed before proceeding.
 
 ## Advanced Topics
 
-* [Configuring FireBase](/Reference/Firebase)
-* [OpenSALT Command Cookbook](/Reference/OpenSALT-Command-Cookbook)
+* [Configuring FireBase](Reference/Firebase)
+* [OpenSALT Command Cookbook](Reference/OpenSALT-Command-Cookbook)
 * [Using OpenSALT in "Chooser Mode."](Reference/Running-OpenSALT-in-Chooser-Mode)
 * [Reference: Severity Levels and Definitions](Reference/Severity-Level---Label-Definitions)
-* [Reference: Troubleshooting Tips](/Reference/Troubleshooting-Tips)
+* [Reference: Troubleshooting Tips](Reference/Troubleshooting-Tips)
