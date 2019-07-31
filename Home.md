@@ -11,7 +11,7 @@ While this wiki will guide you through the process of setting up, configuring an
 * [Docker](https://www.docker.com/)
 * [Docker Compose](https://docs.docker.com/compose/)
 * [Symfony](https://symfony.com/)
-* Makefile
+* [Makefile](https://linuxconfig.org/how-to-install-gcc-the-c-compiler-on-ubuntu-18-04-bionic-beaver-linux)
 
 Docker and Docker Compose will need to be installed before proceeding.
 
