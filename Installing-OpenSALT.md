@@ -36,6 +36,7 @@ _The **initial_dev_install.sh** command creates an initial super admin "**admin*
   make force-build
   ```
   * Linux users should note that a new user group, `docker`, has been created. The user that will interact with the Docker service will need to be in this group.
+`usermod -g docker $USER`
   * Linux users also set the MySQL folder permissions: `chmod -R 777 docker/data/mysql`
   * Linux users should set the cache directory permssions: `chmod 777 var/cache`
   
