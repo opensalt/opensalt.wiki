@@ -1,3 +1,5 @@
+The following document outlines the steps to install OpenSALT on *nix-based operating systems. This document assumes you have read and are compliant with the [minimum requirements](Home) for OpenSALT. Where necessary, divergent processes for different operating systems are noted. 
+
 ## Install Docker and Docker Compose, First
 
 * Install Docker from [here](https://www.docker.com/products/docker)
@@ -7,6 +9,8 @@
 `git clone https://github.com/opensalt/opensalt.git` 
 
 ## Automatic Installation:
+__Note:__ Ubuntu 18.04 users may find that automatic installation isn't possible for them because of permissions issues with created files.
+
 OpenSALT comes pre-loaded with batch scripts that can largely automate the process of setting up OpenSALT on your server. Run the following command to attempt automatic installation:
 `./local-dev/initial_dev_install.sh`
 
