@@ -23,7 +23,7 @@ _The **initial_dev_install.sh** command creates an initial super admin "**admin*
   cp docker/.env.dist docker/.env
   ln -s docker/.env .env
 
-  ln -s docker-compose.dev.yml docker/docker-compose.yml
+  ln -s docker/docker-compose.dev.yml docker/docker-compose.yml
   ```
 
 2. Next, edit the `.env` file to set the correct configuration settings for your server.
