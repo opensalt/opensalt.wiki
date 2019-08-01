@@ -31,7 +31,7 @@ _The **initial_dev_install.sh** command creates an initial super admin "**admin*
    * To start up our Docker containers, we use a `Makefile` function: `make up`
    * To stop the application, we use `make down`
 
-4. Next, install the libraries configured by Composer and Yarm with this function:
+4. Next, install the libraries configured by Composer and Yarn with this function:
   ```
   make force-build
   ```
