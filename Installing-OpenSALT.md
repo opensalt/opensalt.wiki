@@ -52,7 +52,10 @@ _The **initial_dev_install.sh** command creates an initial super admin "**admin*
 
 6. Browse to [http://127.0.0.1:3000/app_dev.php/](http://127.0.0.1:3000/app_dev.php/) and you shoud see the initial OpenSALT view, with debug turned on
   - Note that the port here should be the value of `PORT` in the `.env` file (default being 3000)
-  
-7. If you have run these manual tasks, you will also need to create the administrative account and password for the system: `./bin/console salt:user:add [username] [--password="secret"] [--role="rolename"]`
+
+7. If you have run these manual tasks, you will also need to create the administrative account and password for the system:
 
 8. To create an organization use `./bin/console salt:org:add [organization name]`
+  
+9. To create a user: `./bin/console salt:user:add [username] [--password="secret"] [--role="rolename"]`
+   * Note that "super-admin" is the proper user role for administrative accounts.
