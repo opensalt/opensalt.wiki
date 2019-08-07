@@ -50,7 +50,7 @@ __Note:__ These directions are not to be followed.
 3b368a9b3d77        opensalt/php:7.3-fpm         "docker-php-entrypoi…"   10 seconds ago      Up 9 seconds        9000/tcp               cftf_phpfpm_1
 c304c368eb36        percona:5.7                  "/docker-entrypoint.…"   11 seconds ago      Up 10 seconds       3306/tcp               cftf_db_1
   ```
-4a. If the server with the name `cftf_db_1 server` is not listed, you most likely need to set permissions for the cache and mysql directories:
+4a. If the server with the name `cftf_db_1` is not listed, you most likely need to set permissions for the cache and mysql directories:
   ```
   chmod -R 777 docker/data/mysql
   chmod -R 777 var/cache
