@@ -55,6 +55,7 @@ c304c368eb36        percona:5.7                  "/docker-entrypoint.…"   11 s
   chmod -R 777 docker/data/mysql
   chmod -R 777 var/cache
   ```
+4b. Repeat steps #3 and 4 as necessary.
 
 5. Next, install the libraries configured by Composer and Yarn with this function:
   ```
