@@ -9,12 +9,14 @@ The following document outlines the steps to install OpenSALT on *nix-based oper
 `git clone https://github.com/opensalt/opensalt.git` 
 
 ## Automatic Installation:
-__Note:__ Ubuntu 18.04 users may find that automatic installation isn't possible for them because of permissions issues with created files.
+__Note:__ These directions are not to be followed.
 
-OpenSALT comes pre-loaded with batch scripts that can largely automate the process of setting up OpenSALT on your server. Run the following command to attempt automatic installation:
+> __Note:__ Ubuntu 18.04 users may find that automatic installation isn't possible for them because of permissions issues with created files.
+
+> OpenSALT comes pre-loaded with batch scripts that can largely automate the process of setting up OpenSALT on your server. Run the following command to attempt automatic installation:
 `./local-dev/initial_dev_install.sh`
 
-_The **initial_dev_install.sh** command creates an initial super admin "**admin**" with password "**secret**"_
+> _The **initial_dev_install.sh** command creates an initial super admin "**admin**" with password "**secret**"_
 
 ## Manual Installation:
 
