@@ -18,6 +18,7 @@ __Note:__ These directions are not to be followed.
 
 > _The **initial_dev_install.sh** command creates an initial super admin "**admin**" with password "**secret**"_
 
+
 ## Manual Installation:
 
 1. To begin manually installing OpenSALT, first create a custom `.env` file where you will assign custom values to your application:
