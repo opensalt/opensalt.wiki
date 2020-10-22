@@ -80,5 +80,5 @@ c304c368eb36        percona:5.7                  "/docker-entrypoint.…"   11 s
 9. To create an organization use `./bin/console salt:org:add [organization name]`
   
 10. To create a user: `./bin/console salt:user:add [username] [--password="secret"] [--role="rolename"]`
-   * Note that "super-admin" is the proper user role for administrative accounts.
+   * Note that "super-user" is the proper user role for administrative accounts.
    * Note that you MUST add the organization BEFORE adding the user. Failure to do so will leave you stuck in the batch process with no exit.
