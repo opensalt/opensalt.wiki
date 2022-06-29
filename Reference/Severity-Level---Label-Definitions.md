@@ -1,4 +1,4 @@
-# Severity Levels (Bugs only)
+# Severity Levels (Defects only)
 
 ### Severity 1 - Critical
 The system is unavailable to a large portion of the product’s users or a major and vital feature of the system is unavailable to a large portion of the product’s users adversely affecting the ability to use the core product. There is no work-around.
